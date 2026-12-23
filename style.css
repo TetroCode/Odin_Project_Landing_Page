@@ -46,6 +46,8 @@ ul {
     padding: 30px 60px;
 
     display: flex;
+    justify-content: center;
+    align-items: center;
 
 }
 
@@ -193,4 +195,66 @@ footer {
     text-align: right;
     font-size: smaller;
     font-weight: bolder;
+}
+
+.divfour {
+    height: 220px;
+    width: auto;
+    background-color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.bluebox {
+    height: 75px;
+    width: 650px;
+    padding: 15px 30px;
+
+    background-color: #3882F6;
+    border-radius: 8px;
+
+    color: white;
+    font-size: large;
+    text-align: left;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.tile {
+    height: 50px;
+    width: 400px;
+    margin-left: 25px;
+
+
+}
+
+.subtext1 {
+    color: rgba(226, 224, 224, 0.593);
+    font-size: small;
+
+}
+
+button {
+    margin-right: 30px;
+    border-style: solid;
+    border-width: 1.5px;
+    border-color: white;
+    border-radius: 8px;
+
+}
+
+footer {
+    background-color: #1F2937;
+    padding: 30px;
+    font-size: smaller;
+    font-weight: 400;
+    text-align: center;
+
+
 }
